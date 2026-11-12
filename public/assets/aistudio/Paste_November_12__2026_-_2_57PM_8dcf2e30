@@ -1,0 +1,1328 @@
+# PROJECT: PREMIUM RESTAURANT RESERVATION & MANAGEMENT SAAS PLATFORM
+
+## 1. YOUR ROLE AND PROJECT OBJECTIVE
+
+Act as a senior full-stack software engineer, SaaS product architect, UI/UX designer, database architect and product designer.
+
+Build a complete, modern, premium-quality restaurant reservation and management web application.
+
+This must be a functional web application, not just a static website, landing page or UI prototype.
+
+The platform has two major systems:
+
+A. PUBLIC CUSTOMER-FACING RESTAURANT WEBSITE
+B. PRIVATE RESTAURANT ADMINISTRATION AND MANAGEMENT DASHBOARD
+
+Both systems must be integrated into one application with consistent data flow.
+
+The public website allows visitors to discover restaurants, explore restaurant information, browse menus, view available seating, make reservations and optionally pre-order meals.
+
+The private administration dashboard allows restaurant owners and employees to manage reservations, tables, customers, restaurant operations, meal orders, revenue, analytics, staff and restaurant settings.
+
+The restaurant dashboard is the most important operational component of this product.
+
+Build the application with a professional SaaS architecture, scalable component structure and a design suitable for presenting to real restaurant owners.
+
+Do not generate a basic template. Build an impressive, complete and commercially presentable demonstration product.
+
+---
+
+# 2. CORE PRODUCT ARCHITECTURE
+
+The application must contain these separate areas:
+
+1. Public Home Page
+2. Restaurant Discovery and Information
+3. Restaurant Details
+4. Menu and Food Categories
+5. Table Availability
+6. Customer Reservation System
+7. Customer Email Verification
+8. Reservation Confirmation
+9. Private Admin Login
+10. Admin Overview Dashboard
+11. Reservation Management
+12. Table Management
+13. Customer Management
+14. Meal Pre-Order Management
+15. Revenue and Analytics
+16. Restaurant Management
+17. Staff Management
+18. Notifications
+19. Reports
+20. Settings
+
+Use a clean URL structure.
+
+Suggested routes:
+
+Public:
+- /
+- /restaurants
+- /restaurants/:slug
+- /restaurants/:slug/menu
+- /booking
+- /booking/confirmation
+- /reservation/lookup
+
+Private:
+- /admin/login
+- /admin/dashboard
+- /admin/reservations
+- /admin/tables
+- /admin/orders
+- /admin/customers
+- /admin/analytics
+- /admin/revenue
+- /admin/restaurant
+- /admin/staff
+- /admin/reports
+- /admin/settings
+
+All admin routes must require authentication.
+
+Do not expose the admin dashboard through the public navigation.
+
+---
+
+# 3. DESIGN DIRECTION – PREMIUM AND MODERN
+
+Create an elegant and premium restaurant technology platform.
+
+The design should feel like a professionally funded SaaS startup product.
+
+Use:
+- Modern typography.
+- Carefully selected premium color palette.
+- Excellent visual hierarchy.
+- High-quality restaurant imagery.
+- Beautiful cards and layouts.
+- Professional navigation.
+- Smooth transitions and subtle animations.
+- Clean data tables.
+- Attractive charts.
+- Consistent iconography.
+- Thoughtful whitespace.
+- Responsive layouts.
+
+Suggested visual direction:
+
+Public website:
+- Premium hospitality aesthetic.
+- Large attractive restaurant photography.
+- Elegant typography.
+- Beautiful restaurant presentation.
+- Attractive food photography.
+- Clear reservation calls to action.
+
+Admin dashboard:
+- Professional SaaS interface.
+- Fixed or collapsible left sidebar.
+- Top navigation bar.
+- Search functionality.
+- Notification center.
+- Profile menu.
+- Dashboard cards.
+- Charts and graphs.
+- Filterable data tables.
+- Professional calendar and table layouts.
+
+Do not make the design excessively colorful or cluttered.
+
+Avoid generic AI dashboard aesthetics.
+
+Use consistent components across all pages.
+
+The desktop experience is especially important, but mobile responsiveness is mandatory.
+
+---
+
+# 4. PUBLIC HOME PAGE
+
+Create an impressive homepage that introduces the restaurant platform.
+
+The homepage should include:
+
+- Premium hero section.
+- Main headline and supporting description.
+- Restaurant discovery/search.
+- Featured restaurants.
+- Popular restaurants.
+- Restaurant categories.
+- Featured dishes.
+- Special dining experiences.
+- Restaurant photographs.
+- Customer testimonials.
+- Benefits of online reservations.
+- Call-to-action buttons.
+- Footer with contact and navigation links.
+
+Visitors should be able to discover restaurants without logging in.
+
+Provide a polished example restaurant dataset for the demonstration.
+
+Use realistic sample restaurant information and attractive images.
+
+Do not use random unrelated photographs.
+
+---
+
+# 5. RESTAURANT DETAILS PAGE
+
+This is one of the most important customer-facing pages.
+
+When visitors select a restaurant, they should see a complete restaurant profile.
+
+Display:
+
+## Restaurant Information
+- Restaurant name.
+- Logo.
+- Main cover image.
+- Photo gallery.
+- Description.
+- Cuisine type.
+- Price range.
+- Rating and review count.
+- Address.
+- Location/map section.
+- Contact number.
+- Email.
+- Website.
+- Opening hours.
+- Available facilities.
+- Dining atmosphere.
+- Dress code, where applicable.
+- Parking availability.
+- Accessibility information.
+- Available dining areas.
+
+## Restaurant Facilities
+
+Include configurable facilities such as:
+- Indoor dining.
+- Outdoor seating.
+- Private dining.
+- Family seating.
+- Wi-Fi.
+- Parking.
+- Wheelchair accessibility.
+- Air conditioning.
+- Special occasions.
+- Live entertainment.
+
+## Restaurant Menu
+
+Display:
+- Food categories.
+- Food photographs.
+- Item names.
+- Descriptions.
+- Prices.
+- Vegetarian indicators.
+- Non-vegetarian indicators.
+- Dietary information.
+- Allergen information, where provided.
+- Availability status.
+
+## Restaurant Reservation Section
+
+Include a prominent reservation widget.
+
+Visitors should be able to select:
+- Date.
+- Time.
+- Number of guests.
+- Dining preference.
+- Available table or seating option.
+
+Display availability based on the restaurant's configured table inventory and booking schedule.
+
+The entire restaurant information page must be editable through the admin dashboard.
+
+---
+
+# 6. CUSTOMER RESERVATION SYSTEM
+
+Customers must NOT need to create an account or log in to browse or make reservations.
+
+Keep the booking experience simple.
+
+## Booking Workflow
+
+STEP 1: Select Restaurant
+
+STEP 2: Select Date
+
+STEP 3: Select Reservation Time
+
+STEP 4: Select Number of Guests
+
+STEP 5: Show Available Tables or Suitable Seating Options
+
+STEP 6: Select Table or Seating Preference
+
+STEP 7: Enter Customer Details
+
+Required:
+- Full name.
+- Email address.
+- Phone number.
+
+Optional:
+- Special occasion.
+- Special requests.
+- Dietary preferences.
+
+STEP 8: Optional Meal Pre-Ordering
+
+STEP 9: Review Reservation
+
+STEP 10: Email Verification
+
+STEP 11: Submit Reservation
+
+STEP 12: Display Booking Confirmation or Pending Approval Status
+
+## Email Verification
+
+Implement an email OTP verification interface.
+
+The intended production workflow:
+
+1. Customer submits email.
+2. Backend generates a verification code.
+3. Code is sent to the customer's email.
+4. Customer enters the code.
+5. Backend verifies the code.
+6. Booking is created after successful verification.
+
+For the initial demonstration, if an actual email provider is not configured, implement a clearly labelled DEMO OTP MODE.
+
+Example:
+- Generate a six-digit demo verification code.
+- Show the demo code in a clearly labelled testing interface or demo notification.
+- Allow the customer to verify it.
+- Clearly distinguish this from real email delivery.
+
+Do not pretend that emails have been sent when no email service is connected.
+
+Implement:
+- OTP expiration.
+- Resend functionality.
+- Attempt limits.
+- Basic rate limiting.
+- Duplicate booking prevention.
+
+## Booking Confirmation
+
+After successful booking, display:
+- Reservation reference.
+- Restaurant name.
+- Customer name.
+- Date.
+- Time.
+- Number of guests.
+- Table number, when assigned.
+- Reservation status.
+- Pre-ordered meals, if any.
+
+Provide a reservation summary that can be printed or saved.
+
+---
+
+# 7. PRIVATE RESTAURANT ADMIN LOGIN
+
+This section must be completely separate from customer access.
+
+Only restaurant administrators and authorized employees should be able to access the management dashboard.
+
+The public homepage must NOT display the admin dashboard.
+
+Do not expose private dashboard data to unauthenticated visitors.
+
+## Demo Authentication
+
+For the initial demonstration, create a working demo login.
+
+Display these demo credentials on the login page in a clearly labelled demonstration area:
+
+Demo email:
+demo@restaurant.com
+
+Demo password:
+1234
+
+Provide a one-click "Enter Demo Dashboard" button as well.
+
+The demo credentials must work without requiring an external authentication provider.
+
+Implement a clear login experience:
+- Email input.
+- Password input.
+- Show/hide password.
+- Login button.
+- Remember session option, if supported safely.
+- Logout.
+- Invalid login feedback.
+- Protected admin routes.
+
+For the demo, use a clearly identified demo authentication mode.
+
+IMPORTANT SECURITY REQUIREMENT:
+
+Do not describe hardcoded frontend demo credentials as production-grade authentication.
+
+The demo mode must not be used for real customer data or actual restaurant operations.
+
+Structure authentication so that real secure server-side authentication can replace demo authentication later.
+
+In production, implement secure password hashing, server-side session validation, authorization checks and role-based access.
+
+---
+
+# 8. ADMIN DASHBOARD – MAIN CONTROL CENTER
+
+This should be one of the most sophisticated parts of the entire application.
+
+Build a complete restaurant operations dashboard.
+
+## Top Dashboard Header
+
+Include:
+- Welcome message.
+- Restaurant name.
+- Current date.
+- Notification icon.
+- Search.
+- Profile menu.
+- Date filter.
+- Quick action buttons.
+
+## KPI Cards
+
+Display:
+
+1. Total Reservations Today.
+2. Pending Reservations.
+3. Confirmed Reservations.
+4. Cancelled Reservations.
+5. Guests Expected Today.
+6. Guests Currently Checked In.
+7. Available Tables.
+8. Occupied Tables.
+9. Revenue Today.
+10. Revenue This Month.
+11. Average Party Size.
+12. Table Utilization Rate.
+
+Each KPI card should include:
+- Main number.
+- Comparison with previous period.
+- Percentage change where meaningful.
+- Small trend indicator.
+- Relevant icon.
+
+Use real calculations from the application's data.
+
+## Dashboard Charts
+
+Include attractive, interactive charts:
+
+- Reservations over the past 7 days.
+- Reservations over the past 7 weeks.
+- Revenue over time.
+- Guest visits.
+- Booking status distribution.
+- Reservations by time slot.
+- Popular dining days.
+- Table occupancy trends.
+- Meal pre-order trends.
+
+Charts should support useful date filters.
+
+## Dashboard Activity Feed
+
+Display recent operational activity:
+
+- New reservation received.
+- Reservation accepted.
+- Reservation cancelled.
+- Customer checked in.
+- New meal pre-order.
+- Reservation completed.
+- Staff action.
+
+## Today's Schedule
+
+Show upcoming reservations in chronological order.
+
+Display:
+- Customer.
+- Time.
+- Party size.
+- Table.
+- Booking status.
+
+## Quick Actions
+
+Provide buttons for:
+- Add Reservation.
+- Add Table.
+- View Reservations.
+- Manage Tables.
+- Add Menu Item.
+- View Orders.
+- View Customers.
+
+Every button must perform its intended action.
+
+---
+
+# 9. RESERVATION MANAGEMENT
+
+Create a dedicated reservation management system.
+
+Use a professional data table with:
+
+- Reservation ID.
+- Customer name.
+- Email.
+- Phone number.
+- Date.
+- Time.
+- Guest count.
+- Assigned table.
+- Booking source.
+- Booking status.
+- Meal pre-order indicator.
+- Created date.
+
+## Filters
+
+Allow staff to filter by:
+
+- Today.
+- Tomorrow.
+- This week.
+- Custom date range.
+- Pending.
+- Confirmed.
+- Cancelled.
+- Completed.
+- Checked in.
+- No-show.
+
+Include:
+- Search.
+- Sorting.
+- Pagination.
+- Export functionality where practical.
+
+## Reservation Actions
+
+Staff must be able to:
+
+- Accept reservation.
+- Reject reservation.
+- Cancel reservation.
+- Edit reservation.
+- Reassign table.
+- Change booking time.
+- Update guest count.
+- Add internal notes.
+- Check in guests.
+- Mark completed.
+- Mark no-show.
+
+Show appropriate confirmation dialogs before important actions.
+
+## Reservation Statuses
+
+Use:
+
+- Pending.
+- Confirmed.
+- Rejected.
+- Cancelled.
+- Checked In.
+- Completed.
+- No Show.
+
+Use consistent visual status indicators.
+
+---
+
+# 10. TABLE MANAGEMENT
+
+Create a dedicated, visual restaurant table-management system.
+
+This is a major feature.
+
+Show all tables in an attractive restaurant floor-plan or grid view.
+
+Allow switching between:
+- Floor Plan View.
+- Grid View.
+- List View.
+
+## Every Table Should Display
+
+- Table number.
+- Seating capacity.
+- Current status.
+- Assigned reservation.
+- Customer name.
+- Guest count.
+- Reservation time.
+- Next available time.
+- Dining area.
+
+## Table Status
+
+- Available.
+- Reserved.
+- Occupied.
+- Cleaning.
+- Unavailable.
+
+Use distinct colors and status labels.
+
+## Table Management Actions
+
+Staff can:
+
+- Add table.
+- Edit table.
+- Delete table.
+- Change capacity.
+- Assign dining area.
+- Temporarily disable a table.
+- View booking schedule.
+- Assign reservation.
+- Change reservation assignment.
+- Mark table occupied.
+- Mark table available.
+- Mark table for cleaning.
+
+## Restaurant Floor Plan
+
+Create a visually appealing sample restaurant floor plan.
+
+Include sample sections:
+- Main Dining.
+- Outdoor Seating.
+- Private Dining.
+- Family Area.
+
+Allow the restaurant to organize tables by section.
+
+Table availability must be linked to reservations and time slots.
+
+Never allow an unavailable table to be booked twice.
+
+---
+
+# 11. MANUAL RESERVATION CREATION
+
+Restaurants also receive telephone reservations and walk-in customers.
+
+Create an Add Reservation feature for staff.
+
+Form fields:
+
+- Customer name.
+- Email.
+- Phone.
+- Date.
+- Time.
+- Number of guests.
+- Table.
+- Dining preference.
+- Special requests.
+- Meal pre-orders.
+- Internal notes.
+
+Staff should be able to save a reservation without requiring customer OTP verification.
+
+Validate:
+- Table availability.
+- Guest capacity.
+- Opening hours.
+- Reservation conflicts.
+
+After saving:
+- Update the reservation list.
+- Update the table status.
+- Update dashboard statistics.
+- Update the daily schedule.
+- Update guest counts.
+
+All these updates must use the same underlying data.
+
+---
+
+# 12. RESERVATION DETAIL VIEW
+
+When staff click a reservation, open a detailed reservation page or side panel.
+
+Show:
+
+## Customer Information
+- Name.
+- Email.
+- Phone.
+- Customer history.
+- Previous reservations.
+
+## Booking Information
+- Reservation ID.
+- Booking date.
+- Reservation time.
+- Guest count.
+- Assigned table.
+- Reservation status.
+- Booking source.
+
+## Meal Information
+- Ordered items.
+- Quantity.
+- Individual prices.
+- Total pre-order value.
+- Preparation status.
+
+## Additional Information
+- Special requests.
+- Dietary preferences.
+- Occasion.
+- Internal notes.
+- Booking creation timestamp.
+
+Include action buttons for:
+- Accept.
+- Reject.
+- Edit.
+- Cancel.
+- Check In.
+- Complete.
+
+The restaurant should be able to understand the entire booking from one screen.
+
+---
+
+# 13. MEAL PRE-ORDERING SYSTEM
+
+Create a complete optional meal pre-ordering feature.
+
+Customers should be able to select food items during the reservation process.
+
+## Customer Side
+
+Display:
+- Menu categories.
+- Food photographs.
+- Item names.
+- Descriptions.
+- Prices.
+- Quantity selectors.
+- Dietary labels.
+- Total amount.
+
+Allow customers to:
+- Add food items.
+- Remove food items.
+- Change quantities.
+- Add special instructions.
+- Review order.
+
+The pre-order should be attached to the reservation.
+
+## Admin Side
+
+Create a dedicated Meal Orders section.
+
+Display:
+- Order ID.
+- Reservation ID.
+- Customer.
+- Table.
+- Food items.
+- Quantity.
+- Total value.
+- Preparation status.
+
+Order statuses:
+- Pending.
+- Accepted.
+- Preparing.
+- Ready.
+- Served.
+- Cancelled.
+
+Staff should be able to update statuses.
+
+Add useful filters for:
+- Upcoming orders.
+- Pending orders.
+- Preparing.
+- Ready.
+- Completed.
+
+---
+
+# 14. CUSTOMER MANAGEMENT
+
+Create a Customer Management section.
+
+Display:
+
+- Customer name.
+- Email.
+- Phone.
+- Total reservations.
+- Completed reservations.
+- Cancelled reservations.
+- Last visit.
+- Total recorded spending.
+- Customer status.
+
+Clicking a customer should open their profile.
+
+The customer profile should include:
+- Personal details.
+- Booking history.
+- Previous meal orders.
+- Special preferences.
+- Recorded spending.
+- Internal staff notes.
+
+Provide customer search and filters.
+
+Do not invent customer spending figures.
+
+---
+
+# 15. REVENUE AND FINANCIAL ANALYTICS
+
+Create a separate Revenue section.
+
+Display:
+
+- Revenue today.
+- Revenue yesterday.
+- Revenue this week.
+- Revenue this month.
+- Revenue over the last 7 weeks.
+- Pre-order value.
+- Recorded payments.
+- Outstanding payments, if tracked.
+- Average order value.
+
+Include:
+- Revenue charts.
+- Date comparisons.
+- Daily and weekly reports.
+- Monthly reports.
+- Revenue breakdowns.
+
+IMPORTANT:
+
+Distinguish between:
+
+1. Estimated reservation value.
+2. Pre-order value.
+3. Actual payments collected.
+
+A reservation is not automatically revenue.
+
+If no payment gateway is integrated, label payment data as sample or simulated.
+
+Do not display fabricated real financial performance.
+
+---
+
+# 16. RESTAURANT MANAGEMENT AND SETTINGS
+
+Create a dedicated restaurant profile management page.
+
+Restaurant owners must be able to edit:
+
+## General Information
+- Restaurant name.
+- Description.
+- Logo.
+- Cover image.
+- Gallery.
+- Cuisine.
+- Price range.
+- Contact information.
+- Address.
+- Website.
+
+## Operating Information
+- Opening hours.
+- Closing hours.
+- Operating days.
+- Holiday closures.
+- Reservation duration.
+- Time intervals.
+- Maximum booking size.
+- Booking advance period.
+- Cancellation policy.
+
+## Dining Configuration
+- Dining areas.
+- Tables.
+- Seating capacity.
+- Table combinations.
+- Indoor/outdoor options.
+- Reservation rules.
+
+## Menu Configuration
+- Food categories.
+- Menu items.
+- Prices.
+- Images.
+- Availability.
+- Dietary labels.
+
+## Booking Rules
+- Automatic confirmation option.
+- Manual approval option.
+- Minimum notice.
+- Maximum advance booking.
+- Cancellation deadline.
+- No-show policy.
+
+All changes must persist in the application's data layer.
+
+---
+
+# 17. STAFF AND PERMISSIONS
+
+Create a Staff Management section.
+
+Provide sample staff records.
+
+Support roles such as:
+
+- Owner.
+- Administrator.
+- Manager.
+- Reservation Staff.
+- Kitchen Staff.
+
+Define permissions:
+
+Owner:
+- Full access.
+
+Administrator:
+- Manage most restaurant settings and operations.
+
+Manager:
+- Reservations, tables, customers and reports.
+
+Reservation Staff:
+- Reservations and customer information.
+
+Kitchen Staff:
+- Meal orders and preparation status.
+
+In demo mode, role switching may be demonstrated through sample accounts.
+
+In production, enforce permissions on the server, not just by hiding buttons.
+
+---
+
+# 18. NOTIFICATIONS
+
+Create a notification center for restaurant staff.
+
+Notifications should include:
+
+- New booking request.
+- Booking accepted.
+- Booking cancelled.
+- Upcoming reservation.
+- Customer checked in.
+- New meal pre-order.
+- Order ready.
+- Table availability updates.
+
+Use in-app notifications.
+
+Prepare the architecture for future email notifications and other integrations.
+
+Clearly label simulated notifications in demo mode.
+
+---
+
+# 19. REPORTS AND EXPORTS
+
+Create a Reports section.
+
+Allow staff to view:
+
+- Daily reservation report.
+- Weekly reservation report.
+- Monthly reservation report.
+- Guest visit report.
+- Table utilization report.
+- Meal pre-order report.
+- Revenue report.
+
+Provide date filters.
+
+Add CSV export functionality where practical.
+
+Reports must be generated from the application data.
+
+---
+
+# 20. SEARCH AND GLOBAL NAVIGATION
+
+Create a professional admin navigation system.
+
+Left sidebar:
+
+1. Overview
+2. Reservations
+3. Table Management
+4. Add Reservation
+5. Meal Orders
+6. Customers
+7. Menu Management
+8. Revenue
+9. Analytics
+10. Reports
+11. Restaurant Profile
+12. Staff & Permissions
+13. Notifications
+14. Settings
+
+Top navigation:
+
+- Global search.
+- Notification center.
+- Date.
+- Restaurant selector, if applicable.
+- User profile.
+- Logout.
+
+Make the sidebar collapsible.
+
+Keep the main dashboard area spacious.
+
+Ensure the layout works on smaller screens.
+
+---
+
+# 21. DATABASE AND APPLICATION DATA ARCHITECTURE
+
+For the initial build, do not require Supabase or any paid external database.
+
+Build a functional demo data layer using the most appropriate architecture supported by the generated project.
+
+Preferred demo implementation:
+- Seeded realistic sample data.
+- Persistent browser storage for demo records where appropriate.
+- Centralized data services.
+- Reusable CRUD functions.
+- Shared data models.
+- Consistent state updates.
+- Data validation.
+- Demo reset functionality.
+
+If the generated environment supports a genuine local backend and database, use them.
+
+Prepare a clean adapter architecture so a production database such as Supabase or PostgreSQL can be integrated later.
+
+Suggested data entities:
+
+- Restaurants.
+- Users.
+- Staff.
+- Roles.
+- Customers.
+- Tables.
+- Dining Areas.
+- Reservations.
+- Reservation Status History.
+- Menu Categories.
+- Menu Items.
+- Meal Orders.
+- Order Items.
+- Payments.
+- Notifications.
+- Restaurant Settings.
+- Activity Logs.
+
+Define relationships properly.
+
+One restaurant should only access its own operational data.
+
+For the current demo, create one fully configured sample restaurant with enough realistic data to demonstrate all dashboard features.
+
+The architecture should allow multiple restaurants to be supported in the future.
+
+IMPORTANT DATA RULES:
+
+- Every dashboard statistic must derive from the shared data layer.
+- Every reservation must be stored and retrievable.
+- Manual reservations must update the same records.
+- Table availability must reflect bookings.
+- Customer history must reflect reservations.
+- Meal orders must link to reservations.
+- Dashboard charts must update when records change.
+- Reservation status changes must be reflected everywhere.
+- Refreshing the demo must preserve data where browser storage is used.
+- Provide a Reset Demo Data option for restoring the original sample dataset.
+
+Do not create separate hardcoded values for each dashboard card.
+
+---
+
+# 22. DEMO DATA AND DEMO EXPERIENCE
+
+The initial product must look populated and impressive immediately after opening it.
+
+Create a realistic sample restaurant.
+
+Suggested example:
+
+Restaurant: The Grand Table
+Cuisine: Contemporary International
+Location: London, United Kingdom
+Opening Hours: 12:00 PM – 11:00 PM
+
+Create:
+- 20–30 sample tables.
+- Multiple dining areas.
+- 50–100 sample reservations across past and future dates.
+- 30–50 sample customers.
+- 20–30 menu items.
+- Sample meal orders.
+- Sample staff accounts.
+- Sample notification records.
+- Realistic historical activity.
+- Sample revenue and payment records clearly labelled as demo data.
+
+Ensure the data is internally consistent.
+
+For example:
+- A table cannot have two overlapping reservations.
+- Completed bookings should not appear as upcoming bookings.
+- Cancelled reservations should not count as confirmed bookings.
+- Guest counts must match the reservation records.
+- Revenue must be derived from clearly identified sample payment records.
+- Pre-orders must be attached to valid reservations.
+
+Create a visible Demo Mode indicator in the administration dashboard.
+
+Allow users to explore the product without damaging the original sample dataset permanently.
+
+---
+
+# 23. SEO AND PERFORMANCE
+
+Optimize the public-facing website for search engines.
+
+Implement:
+
+- Semantic HTML.
+- Proper heading structure.
+- Unique title and meta description for public pages.
+- SEO-friendly restaurant URLs.
+- Open Graph metadata.
+- Canonical URLs where appropriate.
+- Sitemap.
+- Robots.txt.
+- Image alt text.
+- Optimized images.
+- Lazy loading.
+- Mobile-friendly layouts.
+- Appropriate restaurant structured data using Schema.org.
+- Accessible forms and navigation.
+- Good page-loading performance.
+
+Important:
+- Public restaurant pages should be indexable.
+- Admin pages must use noindex directives.
+- Private admin data must never be exposed through public APIs.
+- Do not place customer details in publicly accessible pages.
+
+---
+
+# 24. SECURITY AND RELIABILITY
+
+For the demonstration:
+
+- Clearly identify demo authentication.
+- Do not use actual customer information.
+- Do not claim demo credentials are secure production credentials.
+- Protect admin navigation in demo mode.
+- Keep demo data separate from production data.
+- Validate all forms.
+- Prevent basic duplicate bookings.
+- Handle invalid inputs.
+- Display useful error messages.
+- Provide loading indicators.
+- Handle empty states.
+- Avoid broken navigation.
+
+For production readiness, prepare:
+- Server-side authentication.
+- Password hashing.
+- Session security.
+- Role-based authorization.
+- Database-level access control.
+- Rate limiting.
+- Secure OTP delivery.
+- Audit logs.
+- Booking concurrency protection.
+- Server-side validation.
+
+Never rely on frontend route hiding as the only security mechanism for real restaurant data.
+
+---
+
+# 25. TECHNICAL IMPLEMENTATION
+
+Choose a suitable modern web application stack supported by the Manus environment.
+
+Preferred:
+- React.
+- TypeScript.
+- Modern CSS or Tailwind CSS.
+- Component-based architecture.
+- Reusable UI components.
+- A suitable chart library.
+- A suitable calendar/date picker.
+- Structured data models.
+- Centralized state management where necessary.
+
+Use the best architecture for a deployable web application.
+
+Do not generate unnecessary complexity.
+
+Avoid dependencies that make deployment difficult.
+
+Keep the code organized and maintainable.
+
+Make sure the final project can be exported and independently deployed.
+
+If external API keys or integrations are unavailable, implement a clearly labelled demonstration mode and document exactly what must be configured later.
+
+Do not make Supabase mandatory for this initial demo.
+
+---
+
+# 26. COMPLETE FUNCTIONAL TESTING
+
+Before considering the project complete, test the following workflows.
+
+PUBLIC WEBSITE:
+
+1. Open homepage.
+2. Browse restaurants.
+3. Open restaurant details.
+4. View restaurant photographs.
+5. Browse menu.
+6. Select date and time.
+7. Select number of guests.
+8. View table availability.
+9. Select table.
+10. Enter customer details.
+11. Complete demo OTP verification.
+12. Submit reservation.
+13. See confirmation.
+
+ADMIN DASHBOARD:
+
+14. Open admin login.
+15. Log in using demo credentials.
+16. Access dashboard.
+17. View sample reservations.
+18. Accept a pending reservation.
+19. Reject another reservation.
+20. Edit a reservation.
+21. Create a manual reservation.
+22. Open table management.
+23. Change table status.
+24. View customer profile.
+25. View reservation details.
+26. View meal pre-orders.
+27. Change order preparation status.
+28. View analytics.
+29. View revenue.
+30. Change restaurant details.
+31. Add a menu item.
+32. View staff management.
+33. View reports.
+34. Log out.
+35. Attempt to open an admin URL without authentication and verify that access is blocked.
+
+DATA CONSISTENCY:
+
+36. Confirm that creating a reservation updates the reservation list.
+37. Confirm that it updates the table availability.
+38. Confirm that it updates dashboard statistics.
+39. Confirm that it updates the customer's booking history.
+40. Confirm that changing a reservation status updates the relevant charts and counts.
+41. Confirm that manual bookings use the same data system.
+42. Confirm that meal pre-orders are linked to the right reservation.
+43. Refresh the application and verify that demo data persists where expected.
+
+Fix all critical errors.
+
+Do not claim a test passed if it was not actually performed.
+
+---
+
+# 27. FINAL DELIVERY REQUIREMENTS
+
+Deliver the completed application, not merely a design proposal or a written plan.
+
+The final result must include:
+
+1. Fully designed public restaurant website.
+2. Fully designed private admin login.
+3. Functional demo authentication.
+4. Complete restaurant dashboard.
+5. Reservation management.
+6. Table management.
+7. Manual reservation creation.
+8. Customer management.
+9. Meal pre-ordering.
+10. Menu management.
+11. Revenue and analytics.
+12. Staff and permissions.
+13. Restaurant settings.
+14. Sample data.
+15. Persistent demo functionality.
+16. Responsive layouts.
+17. SEO optimization.
+18. Exportable source code.
+19. Deployment instructions.
+20. Documentation of simulated versus genuinely integrated features.
+
+Do not stop after generating the homepage.
+
+Do not stop after generating the dashboard UI.
+
+Implement the full navigation, workflows, forms, actions and shared data model.
+
+If the application is too large to complete in one generation pass, prioritize completing the core systems and continue implementing the remaining sections without replacing working functionality.
+
+FINAL QUALITY STANDARD:
+
+The application should look and feel like a modern restaurant-management SaaS product that a restaurant owner could confidently explore during a software demonstration.
+
+The customer experience must be elegant and simple.
+
+The administration experience must be comprehensive, operationally useful and data-driven.
+
+The demo must be usable immediately, with no mandatory paid services or external account connections.
+
+Build the complete application now.

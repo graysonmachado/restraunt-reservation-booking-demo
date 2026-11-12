@@ -1,0 +1,6 @@
+{
+  "name": "TableCraft - Premium Restaurant Reservation & Operations SaaS",
+  "description": "Comprehensive restaurant reservation, floor plan table management, customer CRM, and operations SaaS platform with meal pre-ordering and financial analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
